@@ -1,0 +1,3 @@
+Primeiro artefato do repositório.
+Aula prática de Projeto de Software – U4 A4.
+Ferramenta de gestão de configuração: GitHub.
